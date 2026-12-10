@@ -20,9 +20,6 @@ This repository contains my Static website assignments completed as part of the 
 -Structured HTML layout
 -CSS styling
 
-## Live website
-Visit My Static Website
-
 ## Learning platform
 NxtWave CCBP 4.0
 
